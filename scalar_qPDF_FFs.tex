@@ -1,0 +1,343 @@
+\documentclass [10pt]{article}
+
+
+%Packages
+\usepackage{xcolor}
+\usepackage{ dsfont }
+\usepackage{mathtools}
+\usepackage {amsmath}
+\usepackage {amssymb}
+\usepackage {upgreek}
+\usepackage {fullpage}
+\usepackage {graphicx}
+\usepackage{setspace}
+\usepackage{slashed}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{comment}
+\usepackage{float}
+
+
+\setstretch{2}
+
+
+\begin{document}
+
+ 
+
+
+\section{SCALAR DIQUARK MODEL}
+ 
+ %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{The Unpolarized PDF: $f_1(x)$ }
+  %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+ 
+ \noindent The unpolarized distribution $f_1$ counts quarks with momentum fraction $x$,
+regardless of spin. It is obtained with the Dirac structure $\gamma^+$ and by averaging
+over the nucleon spin, $\frac{1}{2}\sum_S$.
+
+ %
+ %
+The TMD is
+%
+\begin{eqnarray}
+f(x,k_\perp^2)
+&=&\int \dfrac{dk^+ dk^-}{(2\pi)^2}P^+\delta \Big(k^+-xP^+\Big)\, \bar{u}(P,S) \, (i g_s)\, \dfrac{i(\slashed k+m)}{k^2-m^2} \dfrac{\gamma^+}{2P^+}  \, \dfrac{i(\slashed k+m)}{k^2-m^2} \, (i g_s)\,u(P,S) \\ \nonumber
+&&\times 2\pi\,\delta\!\left[(P-k)^2 - \lambda^2\right][\mathcal {I}_s(k^2)]^2\\ \nonumber 
+&=&\dfrac{g_s^2}{2}\int \dfrac{dk^-}{2\pi}\, \dfrac{\bar u(P,S)(\slashed k+m)\gamma^+ (\slashed k+m)u(P,S)}{(k^2-m^2)^2} \delta\!\left[(P-k)^2 - \lambda^2\right] \Big|_{k^+=xP^+}\Bigg[\dfrac{k^2-m^2}{(k^2-\Lambda_s^2)^2}\Bigg]^2
+\end{eqnarray}
+%
+Averaging over the nucleon spin
+%
+\begin{eqnarray}
+\dfrac{1}{2}\sum_S \bar u(P,S)(\slashed{k}+m)\gamma^+(\slashed{k}+m)u(P,S)
+&=& Tr\Big[(\slashed{k}+m)\gamma^+(\slashed{k}+m)\dfrac{1}{2}(\slashed{P}+M)\Big] \\
+&=& \dfrac{1}{2} (8k^+(k.P) - 4P^+k^2 + 8mMk^+ + 4m^2P^+ \Big|_{x=k^+/P^+}) \nonumber \\
+&=& 2P^+\left[k_T^2 + (m+xM)^2\right] \nonumber
+\end{eqnarray}
+%
+%
+ and using this  in the numerator
+%
+\begin{eqnarray}
+f(x,k_\perp^2)
+=g_s^2 P^+\int \dfrac{dk^-}{2\pi}\, \dfrac{[k_T^2+(m+xM)^2]}{(k^2-\Lambda_s^2)^4} \delta\!\left[(P-k)^2 - \lambda^2\right] \Big|_{x=k^+/P^+}
+\end{eqnarray}
+%
+Taking the $k^-$ integral using the delta-function
+%
+%
+\begin{eqnarray}
+f(x,k_\perp^2)
+&=&\dfrac{g_s^2}{2}\int \dfrac{dk^-}{2\pi}\, \dfrac{[k_T^2+(m+xM)^2]}{(2xP^+k^--k_T^2-\Lambda_s^2)^4}\dfrac{1}{(1-x)} \delta \Big(k^--\dfrac{M^2}{2P^+}+\dfrac{(k_T^2 + \lambda^2)}{2P^+(1-x)}\Big) \\ \nonumber
+&=&\dfrac{g_s^2}{2} \dfrac{1}{2\pi}\, \dfrac{(1-x)^3[k_T^2+(m+xM)^2]}{(k_T^2+u)^4}
+\end{eqnarray}
+%
+where $u=-x(1-x)M^2+(1-x)\Lambda_s^2+x \lambda^2$
+
+The PDF is 
+%
+\begin{eqnarray}
+f(x)
+=\dfrac{g_s^2}{4\pi } (1-x)^3 \int \dfrac{d^{2}k_T}{(2\pi)^{2}}\, \dfrac{[k_T^2+(m+xM)^2]}{(k_T^2+u)^4}
+\end{eqnarray}
+ 
+ The transverse integrals are calculated as follows
+\begin{eqnarray}
+\int \frac{d^2k_\perp}{(2\pi)^2}\,\frac{k_\perp^2}{\left(k_\perp^2+u\right)^4}
+&=& \pi \int \frac{dk_\perp}{(2\pi)^2}\,\frac{2k_\perp k_\perp^2}{\left(k_\perp^2+u\right)^4}
+= \pi \int \frac{dy}{(2\pi)^2}\,\frac{y}{\left(y+u\right)^4}
+= \pi \int \frac{d\omega}{(2\pi)^2}\,\frac{\omega-u}{(\omega)^4} \\
+&=& \pi \int \frac{d\omega}{(2\pi)^2}\,\frac{\omega-u}{(\omega)^4}
+= \frac{\pi}{(2\pi)^2}\left(-\frac{1}{2\omega^2}+\frac{u}{3\omega^3}\right)
+= \frac{\pi}{(2\pi)^2}\left(-\frac{1}{2(k_\perp^2+u)^2}+\frac{u}{3(k_\perp^2+u)^3}\right)\Bigg|_0^\infty \nonumber \\
+&=& \frac{\pi}{(2\pi)^2}\left(\frac{1}{2u^2}-\frac{1}{3u^2}\right)
+= \frac{\pi}{(2\pi)^2}\,\frac{1}{6u^2} \nonumber
+\label{kT1}
+\end{eqnarray}
+ 
+
+ 
+\begin{eqnarray}
+\int \frac{d^2k_\perp}{(2\pi)^2}\,\frac{1}{\left(k_\perp^2+u\right)^4}
+&=& \pi \int \frac{dk_\perp}{(2\pi)^2}\,\frac{2k_\perp}{\left(k_\perp^2+u\right)^4}
+= \pi \int \frac{dy}{(2\pi)^2}\,\frac{1}{\left(y+u\right)^4}
+= \pi \int \frac{d\omega}{(2\pi)^2}\,\frac{1}{(\omega)^4} \\
+&=& \frac{\pi}{(2\pi)^2}\left(-\frac{1}{3\omega^3}\right)
+= \frac{\pi}{(2\pi)^2}\left(-\frac{1}{3(k_\perp^2+u)^3}\right)\Bigg|_0^\infty
+= \frac{\pi}{(2\pi)^2}\,\frac{1}{3u^3} \nonumber
+\label{kT2}
+\end{eqnarray}
+
+ 
+Using these
+%
+\begin{eqnarray}
+f_1(x)
+&=&\dfrac{g_s^2}{4\pi } (1-x)^3 \int \dfrac{d^{2}k_T}{(2\pi)^{2}}\, \dfrac{[k_T^2+(m+xM)^2]}{(k_T^2+u)^4}\\ \nonumber
+&=&\dfrac{g_s^2}{16\pi^2 } \dfrac{(1-x)^3}{3u^2} \Bigg(\,\frac{1}{2}+\frac{(m+xM)^2 }{u}\Bigg)
+\end{eqnarray}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{The Unpolarized qPDF: $f_1(x,z_T)$ }
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The TMD is
+%
+\begin{eqnarray}
+f(\tilde x,k_\perp^2)
+&=&\int \dfrac{dk^0 dk^z}{(2\pi)^2}P^z\delta \Big(k^z-\tilde xP^z\Big)\, \bar{u}(P,S) \, (i g_s)\, \dfrac{i(\slashed k+m)}{k^2-m^2} \dfrac{\gamma^z}{2P^z}  \, \dfrac{i(\slashed k+m)}{k^2-m^2} \, (i g_s)\,u(P,S) 
+ \dfrac{i}{\left[(P-k)^2 - \lambda^2+i \epsilon\right]}[\mathcal {I}_s(k^2)]^2\\ \nonumber 
+&=&\dfrac{ig_s^2}{2}\int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{\bar u(P,S)(\slashed k+m)\gamma^z (\slashed k+m)u(P,S)}{(k^2-m^2)^2[(P-k)^2-\lambda_s^2+i\epsilon]} \Big|_{k^z=\tilde xP^z}\Bigg[\dfrac{k^2-m^2}{(k^2-\Lambda_s^2)^2}\Bigg]^2
+\end{eqnarray}
+%
+Averaging over the nucleon spin
+%
+\begin{eqnarray}
+\dfrac{1}{2}\sum_S \bar u(P,S)(\slashed{k}+m)\gamma^z(\slashed{k}+m)u(P,S)
+&=& Tr\Big[(\slashed{k}+m)\gamma^z(\slashed{k}+m)\dfrac{1}{2}(\slashed{P}+M)\Big] \\ \nonumber
+&=&\Big(4k^z(k.P) - 2P^zk^2 + 4mMk^z + 2m^2P^z\Big) \Big|_{\tilde x=k^z/P^z} \\ \nonumber 
+&=&2P^z\Big(2\tilde x k^0P^0-2\tilde x^2 P^2_z-k_0^2+\tilde x^2P_z^2+k_T^2+2mM\tilde x+m^2\Big)\\ \nonumber
+&=&2P^z\Big(2\tilde x k^0P^0-\tilde x^2 P^2_z-k_0^2+k_T^2+2mM\tilde x+m^2\Big)\\ \nonumber
+&=&2P^z\Big[k_T^2+(m+\tilde x M)^2-(k^0-\tilde x P^0 )^2\Big]
+\end{eqnarray}
+%
+%
+ and using this  in the numerator
+%
+\begin{eqnarray}
+f(\tilde x,k_\perp^2)
+=ig_s^2P^z\int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{k_T^2+(m+\tilde x M)^2-(k^0-\tilde x P^0 )^2}{(k^2-\Lambda_s^2)^4[(P-k)^2-\lambda_s^2]} \Big|_{k^z=xP^z}
+\end{eqnarray}
+%
+We combine the terms in the denominator using Feynman parameters.  Collins Eq.[A.55]
+
+
+
+\begin{equation}
+\frac{1}{A^{\alpha}B^{\beta}}
+= \frac{\Gamma(\alpha+\beta)}{\Gamma(\alpha)\Gamma(\beta)}
+\int_0^1 \mathrm{d}x \,
+\frac{x^{\alpha-1}(1-x)^{\beta-1}}{\left[Ax + B(1-x)\right]^{\alpha+\beta}} .
+\label{A.55}
+\end{equation}
+
+
+\begin{eqnarray}
+ \dfrac{1}{(k^2-\Lambda_s^2)^4[(P-k)^2-\lambda_s^2]}
+ =\dfrac{\Gamma[5]}{\Gamma[4]\Gamma[1]}\int_0^1 d\alpha \dfrac{\alpha^3}{\Big\{\alpha (k^2-\Lambda_s^2)+(1-\alpha)[(P-k)^2-\lambda_s^2]\Big\}^5}
+\end{eqnarray}
+
+\begin{eqnarray}
+&&\alpha\,(k^2-\Lambda_s^2)+(1-\alpha)\big[(P-k)^2-\lambda^2\big] \\ \nonumber
+&=&\alpha k^2-\alpha\Lambda_s^2+(1-\alpha)\big(P^2-2k\cdot P+k^2\big)-(1-\alpha)\lambda^2 \\ \nonumber
+&=&k^2-2(1-\alpha)\,k\cdot P+(1-\alpha)M^2-\alpha\Lambda_s^2-(1-\alpha)\lambda^2 \\ \nonumber
+&=&\big[k-(1-\alpha)P\big]^2-(1-\alpha)^2M^2+(1-\alpha)M^2-\alpha\Lambda_s^2-(1-\alpha)\lambda^2 \\ \nonumber
+&=&\big[k-(1-\alpha)P\big]^2+\alpha(1-\alpha)M^2-\alpha\Lambda_s^2-(1-\alpha)\lambda^2 \\ \nonumber
+&=&\big[k-(1-\alpha)P\big]^2-\Delta ,
+\qquad \Delta=\alpha\Lambda_s^2+(1-\alpha)\lambda^2-\alpha(1-\alpha)M^2
+\end{eqnarray}
+Writing the square in components, with $k^z=\tilde xP^z$ and $P=(P^0,0_T,P^z)$:
+\begin{eqnarray}
+\big[k-(1-\alpha)P\big]^2
+&=&\big[k^0-(1-\alpha)P^0\big]^2-\big[k^z-(1-\alpha)P^z\big]^2-k_T^2 \\ \nonumber
+&=&\big[k^0-(1-\alpha)P^0\big]^2-(\tilde x-1+\alpha)^2P_z^2-k_T^2
+\end{eqnarray}
+so
+\begin{eqnarray}
+\frac{1}{(k^2-\Lambda_s^2)^4\big[(P-k)^2-\lambda^2\big]}
+&=&4\int_0^1 d\alpha\,\frac{\alpha^3}{\Big\{\big[k^0-(1-\alpha)P^0\big]^2-D+i\epsilon\Big\}^5}, \\ \nonumber
+D&=&k_T^2+(\tilde x-1+\alpha)^2P_z^2+\alpha\Lambda_s^2+(1-\alpha)\lambda^2-\alpha(1-\alpha)M^2
+\end{eqnarray}
+%
+%
+%
+%
+\begin{eqnarray}
+f(\tilde x,k_\perp^2)
+=ig_s^2 \,\, 4 P^z\,\, \int_0^1 d\alpha \,\,\, \alpha^3\,\,\, \int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{k_T^2+(m+\tilde x M)^2-(k^0-\tilde x P^0 )^2}{\Big\{\big[k^0-(1-\alpha)P^0\big]^2-D+i\epsilon\Big\}^5} \Big|_{k^z=xP^z}
+\end{eqnarray}
+%
+%
+%
+Shifting $k_0\to k_0+(1-\alpha)P^0$
+%
+%
+\begin{eqnarray}
+f(\tilde x,k_\perp^2)
+=ig_s^2 \,\, 4 P^z\,\, \int_0^1 d\alpha \,\,\, \alpha^3\,\,\, \int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{k_T^2+(m+\tilde x M)^2-[k^0+(1-\alpha -\tilde x )P^0 ]^2}{(k_0^2-D+i\epsilon)^5} \Big|_{k^z=xP^z}
+\end{eqnarray}
+%
+We were able to switch the $\alpha$ and the $k^0$ integrals because they are both finite.
+
+Expanding the last  term in the numerator;
+%
+\begin{eqnarray}
+f(\tilde x,k_\perp^2)
+=ig_s^2 \,\, 4 P^z\,\, \int_0^1 d\alpha \,\,\, \alpha^3\,\,\, \int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{k_T^2+(m+\tilde x M)^2-k^2_0-2(1-\alpha -\tilde x )k^0P^0- (1-\alpha -\tilde x )^2P^2_0 }{(k_0^2-D+i\epsilon)^5} 
+\end{eqnarray}
+%
+The 4th term integrates to zero since it is odd in $k^0$
+%
+\begin{eqnarray}
+f(\tilde x,k_\perp^2)
+=ig_s^2 \,\, 4 P^z\,\, \int_0^1 d\alpha \,\,\, \alpha^3\,\,\, \int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{k_T^2+(m+\tilde x M)^2-k^2_0- (1-\alpha -\tilde x )^2P^2_0 }{(k_0^2-D+i\epsilon)^5} 
+\end{eqnarray}
+
+Now we separate the integrand into two pieces; the numerator depends on $k^0$ and doesn't depend on $k^0$
+%
+%
+\begin{eqnarray}
+{\mathcal I_1}=\int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{-k^2_0 }{(k_0^2-D+i\epsilon)^5} 
+\end{eqnarray}
+%
+%
+\begin{eqnarray}
+{\mathcal I_2}=\int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{k_T^2+(m+\tilde x M)^2- (1-\alpha -\tilde x )^2P^2_0 }{(k_0^2-D+i\epsilon)^5} 
+\end{eqnarray}
+
+Using 
+%
+\begin{eqnarray}
+\int dk^0 \dfrac{ k_0^2 }{[k_0^2-D+i\varepsilon]^5}
+&=&\int  dk_0\dfrac{ k_0^2 }{[k_0^2-(D-i\varepsilon)]^5}
+=\int  dk^0\dfrac{ k_0^2 }{[k^0-\sqrt{(D-i\varepsilon)}]^5[k^0+\sqrt{(D-i\varepsilon)}]^5}\\ \nonumber
+&=&-\dfrac{2\pi i }{4!}\dfrac{d^4}{d^4k^0}  \dfrac{k_0^2 }{(k^0+\sqrt{D})^5}\Big|_{k^0=\sqrt{D}}=\dfrac{5 i\pi}{128 D^{7/2}}
+\end{eqnarray}
+
+%
+\begin{eqnarray}
+\int  \dfrac{ dk^0 }{[k_0^2-D+i\varepsilon]^5}
+&=&\int  \dfrac{ dk^0 }{[k_0^2-(D-i\varepsilon)]^5}
+=\int  \dfrac{ dk^0 }{[k^0-\sqrt{(D-i\varepsilon)}]^5[k^0+\sqrt{(D-i\varepsilon)}]^5}\\ \nonumber
+&=&-\dfrac{1}{4!}\dfrac{d^4}{d^4k^0}  \dfrac{2\pi i  }{(k^0+\sqrt{D})^5}\Big|_{k^0=\sqrt{D}}=-\dfrac{35 i \pi}{128 D^{9/2}}
+\end{eqnarray}
+%
+%
+%
+%
+\begin{eqnarray}
+{\mathcal I_1}=\int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{-k^2_0 }{(k_0^2-D+i\epsilon)^5} =-\dfrac{5 i}{512\pi \,\, (k_T^2+\omega)^{7/2}}
+\end{eqnarray}
+
+\begin{eqnarray}
+{\mathcal I_2}=\int \dfrac{dk^0}{(2\pi)^2}\, \dfrac{k_T^2+(m+\tilde x M)^2- (1-\alpha -\tilde x )^2P^2_0 }{(k_0^2-D+i\epsilon)^5} 
+=-\dfrac{35 i }{512\pi}\dfrac{ k_T^2+(m+\tilde x M)^2- (1-\alpha -\tilde x )^2P^2_0}{(k_T^2+\omega)^{9/2}}
+\end{eqnarray}
+
+with
+\begin{eqnarray}
+D&=&k_T^2+(\tilde x-1+\alpha)^2P_z^2+\alpha\Lambda_s^2+(1-\alpha)\lambda^2-\alpha(1-\alpha)M^2\\ \nonumber
+D&=&k_T^2+\omega
+\end{eqnarray}
+
+
+So we have the quasi-TMD as
+%
+%
+\begin{eqnarray}
+f(\tilde x,k_\perp^2)
+=\dfrac{20 \,\,g_s^2}{512\,\, \pi} \,\,  P^z\,\, \int_0^1 d\alpha \,\,\, \alpha^3\,\,\, 
+\Bigg(\dfrac{1 }{\,\, (k_T^2+\omega)^{7/2}}
++\dfrac{ 7\Big[k_T^2+(m+\tilde x M)^2- (1-\alpha -\tilde x )^2P^2_0\Big]}{(k_T^2+\omega)^{9/2}}
+\Bigg)
+\end{eqnarray}
+
+The qPDF is 
+
+\begin{eqnarray}
+f(\tilde x)
+=\dfrac{20 \,\,g_s^2}{512\,\, \pi} \,\,  P^z\,\, \int_0^1 d\alpha \,\,\, \alpha^3\,\,\, 
+\int\dfrac{ d^2k_T}{(2\pi)^2}\Bigg(\dfrac{1 }{\,\, (k_T^2+\omega)^{7/2}}
++\dfrac{ 7\Big[k_T^2+(m+\tilde x M)^2- (1-\alpha -\tilde x )^2P^2_0\Big]}{(k_T^2+\omega)^{9/2}}
+\Bigg)
+\end{eqnarray}
+
+Transverse integrals are taken as follows
+%
+\begin{eqnarray}
+\int\dfrac{ d^2k_T}{(2\pi)^2}\dfrac{1 }{\,\, (k_T^2+\omega)^{7/2}}
+=\int\dfrac{ dk_T}{(2\pi)^2}\dfrac{2\pi k_T }{\,\, (k_T^2+\omega)^{7/2}}
+=\dfrac{1}{10\pi}\dfrac{1}{\omega^{5/2}}
+\end{eqnarray}
+%
+%
+\begin{eqnarray}
+\int\dfrac{ d^2k_T}{(2\pi)^2}\dfrac{ k_T^2}{(k_T^2+\omega)^{9/2}}
+=\dfrac{1}{35\pi}\dfrac{1}{\omega^{5/2}}
+\end{eqnarray}
+%
+%
+\begin{eqnarray}
+\int\dfrac{ d^2k_T}{(2\pi)^2}\dfrac{1}{(k_T^2+\omega)^{9/2}}
+=\dfrac{1}{14\pi}\dfrac{1}{\omega^{7/2}}
+\end{eqnarray}
+%
+%
+Use  $ d^2k_T=2\pi k_Tdk_T\,\,\, k_T^2=y\,\,\, y+\omega=u $.
+%
+%
+With these results
+%
+%
+
+
+\begin{eqnarray}
+f(\tilde x)
+=\dfrac{20 \,\,g_s^2}{512\,\, \pi^2} \,\,  P^z\,\, \int_0^1 d\alpha \,\,\, \dfrac{\alpha^3}{\omega^{5/2}}\,\,\, 
+\Bigg( \dfrac{3}{10}
++\dfrac{[(m+\tilde x M)^2- (1-\alpha -\tilde x )^2P^2_0\Big]}{2\omega}
+\Bigg)
+\end{eqnarray}
+
+
+
+$\omega=(\tilde x-1+\alpha)^2P_z^2+\alpha\Lambda_s^2+(1-\alpha)\lambda^2-\alpha(1-\alpha)M^2$
+
+
+
+\end{document}
+
+
+
+ 
